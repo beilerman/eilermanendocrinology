@@ -25,17 +25,17 @@ const training = [
     years: '2006-2008',
   },
   {
-    type: 'Fellowship in Developmental-Behavioral Pediatrics',
+    type: 'Fellowship in Adult Transitions in Developmental Pediatrics',
     institution: 'Cincinnati Children\'s Hospital Medical Center',
     years: '2005-2006',
   },
   {
     type: 'Residency in Internal Medicine and Pediatrics',
-    institution: 'University of Cincinnati Medical Center',
+    institution: 'University Hospital and Cincinnati Children\'s Hospital, Cincinnati',
     years: '2002-2005',
   },
   {
-    type: 'Internship',
+    type: 'Internship in Internal Medicine and Pediatrics',
     institution: 'Vanderbilt University Medical Center',
     years: '2001-2002',
   },
@@ -80,14 +80,28 @@ const positions = [
   {
     title: 'Co-founder and Chief Medical Officer',
     organization: 'PATH Clinical Decision Support Software, LLC',
+    period: '2016 - Present',
+  },
+  {
+    title: 'Founder — Consulting and Speaking Services',
+    organization: 'Eilerman Endocrinology, LLC',
     period: '2013 - Present',
   },
+]
+
+const societies = [
+  'American Academy of Clinical Endocrinology',
+  'American Diabetes Association',
+  'The Endocrine Society',
+  'The Obesity Society',
+  'American Medical Informatics Association',
 ]
 
 const honors = [
   { title: "Cincinnati's Top Doctors", source: 'Cincinnati Magazine', years: '2010-2020, 2022-2025' },
   { title: 'First Place, Poster Competition', source: 'AACE Annual Meeting', years: '2016' },
   { title: 'Innov8 for Health Winner', source: 'StartUp Competition', years: '2013' },
+  { title: "Patient's Choice Award", source: 'Vitals.com', years: '2009-2012' },
   { title: 'The Endocrine Society Medical Student Achievement Award', source: '', years: '2001' },
   { title: 'Alpha Omega Alpha', source: 'Medical Honor Society', years: '2000' },
   { title: 'Phi Beta Kappa', source: '', years: '1997' },
@@ -111,7 +125,7 @@ export default function About() {
                 Board-Certified Endocrinologist | Research Director | Health Informatics Expert
               </p>
               <p className="text-navy-300 leading-relaxed">
-                Dr. Eilerman is a practicing clinical endocrinologist with over 24 years of experience
+                Dr. Eilerman is a practicing clinical endocrinologist with 25 years of experience
                 in patient care, clinical research, and medical education. He combines deep clinical
                 expertise with advanced training in health informatics to provide comprehensive
                 consulting services for legal, pharmaceutical, and healthcare organizations.
@@ -212,6 +226,17 @@ export default function About() {
                 <p className="text-navy-500 text-sm">Since {cert.year}</p>
               </div>
             ))}
+          </div>
+
+          <div className="mt-12">
+            <h3 className="font-serif text-xl font-semibold text-navy-900 mb-4">Professional Societies</h3>
+            <div className="flex flex-wrap gap-3">
+              {societies.map((society, index) => (
+                <span key={index} className="bg-navy-50 text-navy-700 px-4 py-2 rounded-full text-sm">
+                  {society}
+                </span>
+              ))}
+            </div>
           </div>
         </div>
       </section>

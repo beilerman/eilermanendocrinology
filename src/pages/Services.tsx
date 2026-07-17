@@ -71,8 +71,10 @@ const pharmaExperience = [
   'AstraZeneca',
   'Sanofi',
   'Boehringer Ingelheim',
-  'Amgen',
-  'And 15+ additional companies',
+  'Merck',
+  'Janssen',
+  'Bayer',
+  'And 10+ additional companies',
 ]
 
 export default function Services() {
@@ -89,7 +91,7 @@ export default function Services() {
           </h1>
           <p className="text-xl text-navy-200 max-w-3xl">
             Comprehensive consulting services for legal professionals, pharmaceutical companies,
-            and healthcare organizations, backed by over 24 years of clinical experience.
+            and healthcare organizations, backed by 25 years of clinical experience.
           </p>
         </div>
       </section>

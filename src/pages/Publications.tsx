@@ -14,6 +14,12 @@ const featuredPublications = [
     description: 'CATALYST trial treatment phase results showing mifepristone achieved 1.32% HbA1c reduction vs placebo in patients with hypercortisolism and difficult-to-control diabetes.',
   },
   {
+    title: 'Prevalence of Hypercortisolism in Patients with Difficult-to-Control Type 2 Diabetes and Cardiovascular Disease: Results from CATALYST',
+    journal: 'Metabolism',
+    year: '2025',
+    description: 'CATALYST analysis characterizing the prevalence of hypercortisolism among patients with difficult-to-control type 2 diabetes and established cardiovascular disease.',
+  },
+  {
     title: 'Clinical management of patients with Cushing syndrome treated with mifepristone: consensus recommendations',
     journal: 'Clinical Diabetes and Endocrinology',
     year: '2020',
@@ -23,10 +29,28 @@ const featuredPublications = [
 
 const otherPublications = [
   {
+    title: 'Characterization of Individuals With Difficult-to-Control Type 2 Diabetes and Post-Dexamethasone Suppression Test Cortisol Values',
+    type: 'Abstract',
+    publication: 'Journal of the Endocrine Society',
+    year: '2025',
+  },
+  {
+    title: 'High Medication Burden in Individuals With Difficult-to-Control Type 2 Diabetes: Clinical Characteristics From the CATALYST Study',
+    type: 'Abstract',
+    publication: 'American Heart Association',
+    year: '2025',
+  },
+  {
+    title: 'Setting Goals for Healthy Living',
+    type: 'Article',
+    publication: 'Diabetes Self-Management',
+    year: '2010',
+  },
+  {
     title: 'The Genetics of Polycystic Ovary Syndrome',
     type: 'Book Chapter',
     publication: 'The Complete Polycystic Ovary Syndrome Book',
-    year: '',
+    year: '2008',
   },
 ]
 
@@ -60,10 +84,10 @@ const clinicalTrials = [
     status: 'Completed',
   },
   {
-    name: 'OCEAN',
+    name: 'OCEAN(a)',
     sponsor: 'Amgen',
     focus: 'Olpasiran cardiovascular outcomes',
-    role: 'Site Principal Investigator',
+    role: 'Site Sub-Investigator',
     status: 'Ongoing',
   },
 ]
@@ -73,7 +97,7 @@ const additionalTrials = [
   'GLP-1 receptor agonist studies',
   'SGLT2 inhibitor trials',
   'Obesity medication studies',
-  'Thyroid medication studies',
+  'Cardiovascular outcomes trials (ELIXA, EXSCEL, LIGHT)',
 ]
 
 export default function Publications() {
@@ -204,6 +228,7 @@ export default function Publications() {
                     <h4 className="font-semibold text-navy-900">{pub.title}</h4>
                     <p className="text-navy-600 text-sm">
                       {pub.type} in {pub.publication}
+                      {pub.year && ` (${pub.year})`}
                     </p>
                   </div>
                 </div>

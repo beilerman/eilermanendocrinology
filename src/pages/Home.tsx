@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 
 const credentials = [
-  { label: 'Years Experience', value: '24+' },
+  { label: 'Years Experience', value: '25' },
   { label: 'Board Certifications', value: '4' },
   { label: 'Patient Rating', value: '4.9/5.0' },
   { label: 'Patients Seen Monthly', value: '400+' },
@@ -154,7 +154,7 @@ export default function Home() {
                 CATALYST Trial Investigator
               </h2>
               <p className="text-navy-600 leading-relaxed">
-                Lead investigator on the largest study ever conducted on hypercortisolism in
+                Principal investigator on the largest study ever conducted on hypercortisolism in
                 difficult-to-control diabetes. Published in <em>Diabetes Care</em> (2025),
                 demonstrating 24% prevalence of hypercortisolism and significant treatment outcomes.
               </p>
