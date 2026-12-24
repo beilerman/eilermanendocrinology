@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 
 const credentials = [
   { label: 'Years Experience', value: '25' },
-  { label: 'Board Certifications', value: '4' },
+  { label: 'Current Board Certifications', value: '2' },
   { label: 'Patient Rating', value: '4.9/5.0' },
   { label: 'Patients Seen Monthly', value: '400+' },
 ]

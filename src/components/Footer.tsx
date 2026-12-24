@@ -88,7 +88,7 @@ export default function Footer() {
               &copy; {currentYear} Eilerman Endocrinology, LLC. All rights reserved.
             </p>
             <div className="flex items-center space-x-4 text-sm text-navy-400">
-              <span>Board Certified: Endocrinology | Internal Medicine | Pediatrics | Obesity Medicine</span>
+              <span>Board Certified: Endocrinology, Diabetes &amp; Metabolism | Obesity Medicine</span>
             </div>
           </div>
         </div>

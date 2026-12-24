@@ -54,8 +54,15 @@ const hospitalAffiliations = [
 ]
 
 const certifications = [
-  { board: 'American Board of Endocrinology, Diabetes, and Metabolism', year: '2008' },
+  {
+    board: 'American Board of Internal Medicine: Endocrinology, Diabetes, and Metabolism',
+    year: '2008',
+  },
   { board: 'American Board of Obesity Medicine', year: '2012' },
+]
+
+// Lapsed certifications. Keep these separate from current ones.
+const pastCertifications = [
   { board: 'American Board of Internal Medicine', year: '2005' },
   { board: 'American Board of Pediatrics', year: '2005' },
 ]
@@ -214,7 +221,7 @@ export default function About() {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="section-heading mb-10">Board Certifications</h2>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid md:grid-cols-2 gap-6">
             {certifications.map((cert, index) => (
               <div key={index} className="bg-white rounded-xl p-6 text-center shadow-sm hover:shadow-md transition-all duration-300">
                 <div className="w-16 h-16 bg-gold-100 rounded-full mx-auto mb-4 flex items-center justify-center">
@@ -227,6 +234,10 @@ export default function About() {
               </div>
             ))}
           </div>
+          <p className="text-navy-500 text-sm mt-6 text-center">
+            Past certifications (lapsed):{' '}
+            {pastCertifications.map((cert) => `${cert.board} (certified ${cert.year})`).join('; ')}
+          </p>
 
           <div className="mt-12">
             <h3 className="font-serif text-xl font-semibold text-navy-900 mb-4">Professional Societies</h3>

@@ -279,7 +279,7 @@ export default function Expertise() {
               </div>
               <h3 className="font-semibold text-navy-900 mb-2">Dual Board Certification</h3>
               <p className="text-navy-600 text-sm">
-                Internal Medicine AND Pediatrics—a rare combination providing comprehensive perspective
+                Endocrinology, Diabetes &amp; Metabolism and Obesity Medicine, with residency training in internal medicine and pediatrics
               </p>
             </div>
             <div className="text-center">
