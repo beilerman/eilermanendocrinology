@@ -113,7 +113,7 @@ export default function Publications() {
             Contributing to Medical Knowledge
           </h1>
           <p className="text-xl text-navy-200 max-w-3xl">
-            Published researcher with experience as principal investigator on landmark
+            Published researcher with experience as site principal investigator on landmark
             clinical trials in diabetes, obesity, and endocrine disorders.
           </p>
         </div>
@@ -275,7 +275,7 @@ export default function Publications() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="section-heading mb-4">Clinical Trial Experience</h2>
           <p className="section-subheading mb-10">
-            Principal investigator on major pharmaceutical trials across diabetes, obesity,
+            Site principal investigator on major pharmaceutical trials across diabetes, obesity,
             and cardiovascular disease.
           </p>
 

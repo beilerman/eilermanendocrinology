@@ -22,7 +22,7 @@ export default function Footer() {
             </div>
             <p className="text-navy-300 text-sm leading-relaxed max-w-md">
               Expert witness services, pharmaceutical consulting, and medical advisory
-              from a board-certified endocrinologist with 25 years of clinical experience.
+              from a board-certified endocrinologist in clinical practice since 2008.
             </p>
           </div>
 

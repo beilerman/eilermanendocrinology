@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 
 const credentials = [
-  { label: 'Years Experience', value: '25' },
+  { label: 'Years in Practice', value: '18' },
   { label: 'Current Board Certifications', value: '2' },
   { label: 'Patient Rating', value: '4.9/5.0' },
   { label: 'Patients Seen Monthly', value: '400+' },
@@ -99,7 +99,7 @@ export default function Home() {
               </p>
               <p className="text-lg text-navy-300 mb-8 max-w-xl leading-relaxed">
                 Expert witness testimony, pharmaceutical consulting, and medical advisory services
-                backed by over two decades of clinical experience and landmark research.
+                backed by 18 years of clinical practice and landmark research.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link
@@ -154,7 +154,7 @@ export default function Home() {
                 CATALYST Trial Investigator
               </h2>
               <p className="text-navy-600 leading-relaxed">
-                Principal investigator on the largest study ever conducted on hypercortisolism in
+                Site principal investigator on the largest study ever conducted on hypercortisolism in
                 difficult-to-control diabetes. Published in <em>Diabetes Care</em> (2025),
                 demonstrating 24% prevalence of hypercortisolism and significant treatment outcomes.
               </p>

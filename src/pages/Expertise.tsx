@@ -152,7 +152,7 @@ export default function Expertise() {
           </h1>
           <p className="text-xl text-navy-200 max-w-3xl">
             Comprehensive expertise across the full spectrum of endocrine disorders,
-            supported by over 24 years of clinical experience and active research involvement.
+            supported by 18 years of clinical practice and active research involvement.
           </p>
         </div>
       </section>
@@ -301,7 +301,7 @@ export default function Expertise() {
               </div>
               <h3 className="font-semibold text-navy-900 mb-2">Active Researcher</h3>
               <p className="text-navy-600 text-sm">
-                Principal investigator on landmark trials including CATALYST
+                Site principal investigator on landmark trials including CATALYST
               </p>
             </div>
             <div className="text-center">

@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 const feeSchedule = [
   {
     service: 'Retainer',
-    rate: '$500',
+    rate: '$1,000',
     description: 'Non-refundable retainer to initiate engagement',
     notes: 'Required before case review begins',
   },
@@ -122,8 +122,11 @@ export default function Fees() {
               <div>
                 <h3 className="font-semibold text-navy-900 mb-2">Deposition and Trial Cancellations</h3>
                 <p className="text-navy-600">
-                  Cancellation with less than or equal to one week notice requires payment
-                  of one full day of trial time (8 hours at $800/hour = $6,400).
+                  Deposition cancellation with one week&apos;s notice or less requires payment of $1,600.
+                </p>
+                <p className="text-navy-600 mt-2">
+                  Trial cancellation with one week&apos;s notice or less requires payment of one full
+                  day of trial time (8 hours at $800/hour = $6,400).
                 </p>
               </div>
             </div>
@@ -173,7 +176,7 @@ export default function Fees() {
             <div className="bg-white rounded-xl p-6 shadow-sm">
               <h3 className="font-semibold text-navy-900 mb-3">Retainer</h3>
               <p className="text-navy-600 text-sm">
-                Non-refundable $500 retainer required to initiate engagement.
+                Non-refundable $1,000 retainer required to initiate engagement.
                 Applied to first invoice.
               </p>
             </div>

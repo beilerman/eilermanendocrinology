@@ -132,7 +132,7 @@ export default function About() {
                 Board-Certified Endocrinologist | Research Director | Health Informatics Expert
               </p>
               <p className="text-navy-300 leading-relaxed">
-                Dr. Eilerman is a practicing clinical endocrinologist with 25 years of experience
+                Dr. Eilerman is a practicing clinical endocrinologist with 18 years of experience
                 in patient care, clinical research, and medical education. He combines deep clinical
                 expertise with advanced training in health informatics to provide comprehensive
                 consulting services for legal, pharmaceutical, and healthcare organizations.

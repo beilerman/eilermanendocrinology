@@ -91,7 +91,7 @@ export default function Services() {
           </h1>
           <p className="text-xl text-navy-200 max-w-3xl">
             Comprehensive consulting services for legal professionals, pharmaceutical companies,
-            and healthcare organizations, backed by 25 years of clinical experience.
+            and healthcare organizations, backed by 18 years of clinical practice.
           </p>
         </div>
       </section>
